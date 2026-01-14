@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform</title>
+    <style>
+        .box{
+            height: 50px;
+            width: 50px;
+            border: 3px solid red;
+            background-color: aqua;
+            position: relative;
+            top: 100px;
+            left: 100px;
+            transform: rotate(180deg);
+            transition: all 2s ease-in;
+        }
+        .box:hover{
+            transform: rotatex(270deg);
+            transform: scale(2);
+            transform: translate(50px,50px);
+            transform: skew(45deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Rotate</div>
+</body>
+</html>

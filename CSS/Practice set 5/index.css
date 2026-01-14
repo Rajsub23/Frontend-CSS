@@ -1,0 +1,47 @@
+*{
+    margin: 0px; padding: 0px;
+}
+nav{
+    padding: 50px;
+}
+nav a{
+    text-decoration: none;
+    margin-left: 50px;
+    padding: 5px;
+
+}
+header{
+    background-color: aqua;
+    height: 30px;
+}
+#second {
+    height: 80px;
+    width: 50px;
+    background-color: chartreuse;
+    border-radius: 50%;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: chocolate;
+    margin: 5px; 
+    display: inline-block;
+}
+#box2{
+    z-index: 2;
+    position: absolute;
+    left: 20px;
+}
+#container{
+    border: 3px solid black;
+}
+#box4 {
+    position: fixed ;
+    right: 10px;
+}
+footer{
+    position: fixed;
+    bottom: 0%;
+    background-color: aqua;
+
+}
